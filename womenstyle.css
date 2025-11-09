@@ -1,0 +1,264 @@
+.navigation{
+    margin: auto;
+    width: 60%;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aquamarine;
+    align-items: center;
+    border-radius: 30px;
+    border: 2px solid black;
+}
+.a1{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 30px;
+}
+.a1:hover{
+    font-size: 30px;
+}
+.hh2{
+    text-align: center;
+    font-size: 35px;
+    color: rgb(24, 53, 53);
+}
+.hh2:hover{
+    cursor: pointer;
+}
+.div2{
+    display: flex;
+    height: 550px;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+.div3{
+    border-radius: 20px;
+    background-image: url(imeges/model4.1);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 400px;
+}
+.div4{
+    border-radius: 20px;
+    background-image: url(imeges/model4.2);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 400px;
+}
+.div5{
+    border-radius: 20px;
+    background-image: url(imeges/model4.10);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 400px;
+}
+.div6{
+    border-radius: 20px;
+    background-image: url(imeges/model4.4);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 400px;
+}
+.div3:hover{
+    box-shadow: 0px 0px 20px rgb(1, 1, 3);
+    transform: scale(1.05) ;
+    cursor: pointer;
+    transition: all 1s ease-in-out 0.3s ;
+}
+.div4:hover{
+    box-shadow: 0px 0px 20px rgb(1, 1, 3);
+    transform: scale(1.05) ;
+    cursor: pointer;
+    transition: all 1s ease-in-out 0.3s ;
+}
+.div5:hover{
+    box-shadow: 0px 0px 20px rgb(1, 1, 3);
+    transform: scale(1.05) ;
+    cursor: pointer;
+    transition: all 1s ease-in-out 0.3s ;
+}
+.div6:hover{
+    box-shadow: 0px 0px 20px rgb(1, 1, 3);
+    transform: scale(1.05) ;
+    cursor: pointer;
+    transition: all 1s ease-in-out 0.3s ;
+}
+.div3:hover{
+    box-shadow: 0px 0px 20px rgb(1, 1, 3);
+    transform: scale(1.05) ;
+    cursor: pointer;
+    transition: all 1s ease-in-out 0.3s ;
+}
+.divv1{
+    height: 550px;
+    display: flex;
+    justify-content: space-between;
+}
+.divv2{
+    background-image: url(imeges/model4.5);
+    height: 840px;
+    width: 30%;
+    display: flex;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 20px;
+}
+
+.divv3{
+    width: 50%;
+    height: 600px;
+    font-size: 50px;
+    text-align: left;
+    display: flex;
+}
+.hhh2{
+    font-size: 70px;
+    text-align: left;
+    padding: 90px;
+}
+.divv7{
+    display: grid;
+    height: 1300px;
+    grid-template-columns: repeat(8,8fr);
+    grid-template-rows: repeat(12,90px);
+    gap: 20px;
+}
+.divv8{
+    grid-column: 1/3;
+    grid-row: 1/3;
+    border-radius: 30px;
+    background-image: url(imeges/model4.6);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv9{
+    grid-column: 3/5;
+    grid-row: 1/4;
+    border-radius: 30px;
+    background-image: url(imeges/model4.7);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv10{
+    grid-column: 5/7;
+    grid-row: 1/5;
+    border-radius: 30px;
+    background-image: url(imeges/model4.9);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv11{
+    grid-column: 7/9;
+    grid-row: 1/6;
+    border-radius: 30px;
+    background-image: url(imeges/model4.3);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv12{
+    grid-column: 1/3;
+    grid-row: 3/5;
+    border-radius: 30px;
+    background-image: url(imeges/model4.11);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv13{
+    grid-column: 3/5;
+    grid-row: 4/7;
+    border-radius: 30px;
+    background-image: url(imeges/model4.12);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv14{
+    grid-column: 5/7;
+    grid-row: 5/9;
+    border-radius: 30px;
+    background-image: url(imeges/model4.13);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv15{
+    grid-column: 7/9;
+    grid-row: 6/11;
+    border-radius: 30px;
+    background-image: url(imeges/model4.15);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv16{
+    grid-column: 1/3;
+    grid-row: 5/9;
+    border-radius: 30px;
+    background-image: url(imeges/model4.16);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv17{
+    grid-column: 1/3;
+    grid-row: 9/13;
+    border-radius: 30px;
+    background-image: url(imeges/model4.17);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv18{
+    grid-column: 3/5;
+    grid-row: 7/10;
+    border-radius: 30px;
+    background-image: url(imeges/model21.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv19{
+    grid-column: 3/5;
+    grid-row: 10/13;
+    border-radius: 30px;
+    background-image: url(imeges/model4.19);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv20{
+    grid-column: 5/7;
+    grid-row: 9/13;
+    border-radius: 30px;
+    background-image: url(imeges/model19.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.divv21{
+    grid-column: 7/9;
+    grid-row: 11/13;
+    border-radius: 30px;
+    background-image: url(imeges/model20.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#divs:hover{
+    box-shadow: 0px 0px 20px rgb(0, 0, 0);
+    transform: scale(1.03) ;
+    transition: all 1s ease-in-out 0.3s ;
+}
